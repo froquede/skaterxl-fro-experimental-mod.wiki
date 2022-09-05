@@ -6,8 +6,10 @@ Current public version: 1.13.3
 
 This feature changes the time curve of the pop animation so your legs doesn't extend as much as on vanilla, giving a more natural look to the skater pop animation
 
-![Without realistic animation curve](https://media.discordapp.net/attachments/983493058391838770/991803958924427264/20220629152544_1.jpg)
-![With realistic animation curve](https://media.discordapp.net/attachments/983493058391838770/991804038716862564/20220629152624_1.jpg)
+<p align="center">
+  <img width="460" alt="Without realistic animation curve" src="https://media.discordapp.net/attachments/983493058391838770/991803958924427264/20220629152544_1.jpg">
+  <img width="460" alt="With realistic animation curve" src="https://media.discordapp.net/attachments/983493058391838770/991804038716862564/20220629152624_1.jpg">
+</p>
 
 > **Velocity based pushing**
 
