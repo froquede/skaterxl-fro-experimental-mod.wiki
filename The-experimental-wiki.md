@@ -24,6 +24,17 @@ A series of tweaks on the bail state so it doesn't feel so ragdoll-ish
 
 
 
+### • Body customization
+
+### • Head customization
+
+### • Camera
+
+### • Gameplay
+
+### • Multiplayer
+
+
 ## FAQ
 > **How do i open this mod?**
 
