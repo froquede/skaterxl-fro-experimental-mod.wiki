@@ -3,7 +3,7 @@
 Current public version: 1.13.3
 
 ## Guide
-### Animations
+### • Animations
 > "Realistic" animation curve on pop
 
 This feature changes the time curve of the pop animation so your legs doesn't extend as much as on vanilla, giving a more natural look to the skater pop animation
