@@ -46,9 +46,32 @@ You can compensate for this by scaling the parent part first and then the childr
 This is used for fixing the clipping arms on setup prewind release, it disables the arms physics only on the exact moment when the fix is needed;
 The alternative arms damping is a set of custom values for the prewind arms animation, it is slower and smoother
 
+> Left and right hand weight 
+
+Use this values for setting the hand mass for the arms physics, the heavier they are the more they will bounce around
+
 ***
 
 ### • Head customization
+
+With this feature you can look forward or anywhere else you want on setup or any other state;
+By default it is only enabled on "Setup" and there's a default stance for that state;
+
+> Delay
+
+The number of frames for activating the head looking animation
+
+> Animation length
+
+The number of frames it will take from the original head rotation to the target one after the delay
+
+> Activation states
+
+Use this section for setting in which states this feature will be activated
+
+> Neck rotation
+
+Setup your own looking stances for both fakie and switch in any state; On grinding you can set a neck rotation for each type of grind
 
 ***
 
