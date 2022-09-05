@@ -77,6 +77,32 @@ Setup your own looking stances for both fakie and switch in any state; On grindi
 
 ### • Camera
 
+Section for the overall settings of the camera and the replay keyframe creator
+
+> Settings - Alpha camera obstacle avoidance
+
+Since v1.2.x.x XL has a new camera system that has obstacle avoidance, use this toggle for deactivating it
+
+> Settings - Camera shake and FOV change
+
+This feature adds a camera shake and changes your field of view based on your velocity, its only enabled on high speeds by default;
+
+* Minimum velocity
+
+  This value sets the minimum speed for activating the camera shake and FOV change
+
+* Shake multiplier
+
+  The distance of the camera shake - a higher value will make the shake go far
+
+* Shake length
+
+  There's a little animation between the random shakes so it looks better, this value sets the animation length between the shakes - a higher value will make the shake to be smoother
+
+* FOV multiplier
+
+  Use this value for augmenting or removing the FOV changes while on high speed
+
 ***
 
 ### • Gameplay
