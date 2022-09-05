@@ -27,7 +27,7 @@ This feature let you play 2 types of animations after entering one of the select
 
 A series of tweaks on the bail state so it doesn't feel so ragdoll-ish 
 
-
+***
 
 ### • Body customization
 
@@ -46,11 +46,19 @@ You can compensate for this by scaling the parent part first and then the childr
 This is used for fixing the clipping arms on setup prewind release, it disables the arms physics only on the exact moment when the fix is needed;
 The alternative arms damping is a set of custom values for the prewind arms animation, it is slower and smoother
 
+***
+
 ### • Head customization
+
+***
 
 ### • Camera
 
+***
+
 ### • Gameplay
+
+***
 
 ### • Multiplayer
 
