@@ -31,6 +31,21 @@ A series of tweaks on the bail state so it doesn't feel so ragdoll-ish
 
 ### • Body customization
 
+> Scale body X / Y / Z
+
+Use this feature for scaling all your skater body in their respective axis
+
+> Body parts scale
+
+Customize each one of the skater parts separately
+Note: some parts are "children" from others, so when you scale the "parent" all the children's objects will be scaled together
+You can compensate for this by scaling the parent part first and then the children's ones
+
+> Alternative setup arms and change setup arms damping
+
+This is used for fixing the clipping arms on setup prewind release, it disables the arms physics only on the exact moment when the fix is needed;
+The alternative arms damping is a set of custom values for the prewind arms animation, it is slower and smoother
+
 ### • Head customization
 
 ### • Camera
