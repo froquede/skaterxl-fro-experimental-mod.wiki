@@ -4,7 +4,7 @@ Current public version: 1.13.3
 ### • Animations
 > **"Realistic" animation curve on pop**
 
-This feature changes the time curve of the pop animation so your legs doesn't extend as much as on vanilla, giving a more natural look to the skater pop animation - this will for sure change your pop height because the animation is now shorter
+This feature changes the time curve of the pop animation so your legs doesn't extend as much as on vanilla, giving a more natural look to the skater pop animation - this will change your pop height because the animation is now shorter
 
 <p align="center">
   <img width="440" alt="Without realistic animation curve" src="https://media.discordapp.net/attachments/983493058391838770/991803958924427264/20220629152544_1.jpg">
