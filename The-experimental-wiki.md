@@ -106,10 +106,13 @@ This feature adds a camera shake and changes your field of view based on your ve
 > Filmer object
 
 This feature let you use the filmers or any custom object that uses a "target" system on the v1.2.x.x of the game;
-
 For using it just type the name of the target object and click "Scan", if your object is found it will be automatically using the target system;
-
 The default value for this input is "Target" which is the default name used by most of the custom objects;
+
+> Force LOD 0 in all objects
+
+This is used basically for the EDS original maps that are unplayable/unfilmable after the performance update but can be used in any map;
+It forces all objects to use the level of detail 0 (most detailed) so they don't look bad but it will be caping some fps from your game;
 
 ***
 
