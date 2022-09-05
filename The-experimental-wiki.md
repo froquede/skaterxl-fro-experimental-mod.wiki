@@ -103,6 +103,12 @@ This feature adds a camera shake and changes your field of view based on your ve
 
   Use this value for augmenting or removing the FOV changes while on high speed
 
+> Filmer object
+
+This feature let you use the filmers or any custom object that uses a "target" system on the v1.2.x.x of the game;
+For using it just type the name of the target object and click "Scan", if your object is found it will be automatically using the target system;
+The default value for this input is "Target" which is the default name used by most of the custom objects;
+
 ***
 
 ### • Gameplay
