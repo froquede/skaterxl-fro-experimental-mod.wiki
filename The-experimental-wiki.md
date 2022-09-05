@@ -93,7 +93,7 @@ This feature adds a camera shake and changes your field of view based on your ve
 
 * Shake multiplier
 
-  The distance of the camera shake - a higher value will make the shake go far
+  The distance of the camera shake - a higher value will make the shake go farther
 
 * Shake length
 
