@@ -16,7 +16,7 @@ A bug turned into a joke feature, you can charge and go vroom
 
 > **Automatically wave and celebrate on:**
 
-This feature lets you play 2 types of animations after entering one of the selected states, you can wave when breaking for example
+This feature let you play 2 types of animations after entering one of the selected states, you can wave when breaking for example
 
 > **Alternative bails**
 
