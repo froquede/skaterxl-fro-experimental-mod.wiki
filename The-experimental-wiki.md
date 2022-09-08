@@ -112,7 +112,13 @@ The default value for this input is "Target" which is the default name used by m
 > Force LOD 0 in all objects
 
 This is used basically for the EDS original maps that are unplayable/unfilmable after the performance update but can be used in any map;
-It forces all objects to use the level of detail 0 (most detailed) so they don't look bad but it will be caping some fps from your game;
+It forces all objects to use the level of detail 0 (most detailed) so they don't look bad but it will be capping some fps from your game;
+You can reset these changes at any moment
+
+<p align="center">
+  <img width="440" alt="Default LOD" src="https://media.discordapp.net/attachments/989887630969831465/1013905512334639154/unknown.png">
+  <img width="440" alt="LOD0" src="https://media.discordapp.net/attachments/989887630969831465/1013905512733089912/unknown.png">
+</p>
 
 ***
 
